@@ -1,0 +1,355 @@
+.bg-body-tertiary_my {
+    background-color: #171d25;
+    
+}
+
+.nav-link {
+    color: #dcdedf !important;
+    text-transform: uppercase;
+}
+
+.dropdown-toggle::after {
+    display: none !important;
+}
+
+.current_page_my {
+    color: #1a9fff !important;
+}
+
+.current {
+    position: relative;
+}
+
+header {
+    font-family: Arial, Helvetica, sans-serif !important;
+    display: flex !important;
+    justify-content: center !important;
+    padding: 15px;
+    background-color: #171d25;
+}
+
+header #dinamic{
+    color: whitesmoke;
+}
+header #dinamic span{
+    margin-left: 20px;
+}
+
+body{
+    background: 
+    radial-gradient(    
+        circle at 15vh 15vh,
+        rgb(9, 37, 68),
+        rgba(3, 35, 67, 0.315)  35%),
+    radial-gradient(    
+        circle at 185vh 15vh,
+        rgb(9, 37, 68),
+        rgba(3, 35, 67, 0.315)  35%)
+    #333 !important;
+
+}
+
+.current::after{
+    content: "";
+    width: 85%;
+    height: 2.5px;
+    position: absolute;
+    border-radius: 3px;
+    background-color: #1a9fff;
+    top: 30px;
+    left: 7px;
+}
+
+.dropdown-menu {
+    background: linear-gradient(rgba(55, 56, 59, 0.647),rgba(16, 16, 16, 0.694)) rgb(87, 88, 96) !important;
+    width: auto;
+}
+
+.dropdown-item {
+    color: #dcdedf !important;
+}
+
+header img{
+    width: 176px;
+    height: 44px;
+}
+
+
+.fullscreen-bg__video{
+    width: 100%;
+    height: 400px;
+}
+
+
+
+.fl >div{
+   width: auto;
+}
+.fl >div div{
+    width: auto;
+    float: left;
+ }
+
+ #shop > div{
+    width: 500px;
+ }
+
+.bl{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+    font-size: 13px !important;
+    text-transform: uppercase !important;
+    font-weight: bold !important;
+    color: #1a9fff !important;
+    text-shadow: 2px 2px 3px black;
+}
+
+.fl > div p{
+    background: linear-gradient(to right, rgba(255, 255, 255, 0.437) 1%, rgba(255, 255, 255, 0)  50%) !important;
+    height: 1px;
+    margin-left: 15px ;
+    margin-top: 15px;
+}
+#shop .vert{
+    width: 2px !important;
+    background: linear-gradient(to bottom, rgba(3, 0, 0, 0.437) 50%, rgba(255, 255, 255, 0.007)  100%) !important;
+    height:  200px !important;
+    margin-right: 15px !important;
+    /* 
+    margin-top: 15px; */
+    float: left !important;
+}
+
+.dropdown-item:hover{
+    background: inherit !important;
+    text-decoration: underline;
+}
+footer{
+    background-color: #171d25;
+    font-family: Arial, Helvetica, sans-serif !important;
+    color: #8f98a0 !important; 
+    padding: 16px 0 16px;
+    
+}
+
+.footer_img {
+    width: 100%;
+}
+
+#footer_img div{
+   width: 10% !important;
+   float: left;
+}
+#footer_img :last-child {
+    height: 25px !important;
+   width: 90px !important;
+    float: right;
+}
+
+.clear{
+    clear: both;
+}
+
+footer a{
+    color: #c6d4df;
+}
+
+#nav2{
+    width: 65%;
+    margin: auto;
+    margin-top: 24px;
+    background: linear-gradient(
+        to left, #184151, #0f216e
+    );
+    font-size: 13px;
+    font-weight: bold;
+    color: #e5e5e5;
+    margin-bottom: 25px;
+}
+
+.form-control{
+    border-radius: 3px;
+    height: 30px;
+    padding: 6px;
+}
+
+.btn-outline-success{
+    height: 30px;
+    border-color: #0f216e !important;
+    border: none !important;
+}
+
+.btn-outline-success:hover{
+   background-color: #5399c4 !important;
+}
+
+.btn-outline-success img{
+    position: relative;
+    top: -5px;
+}
+
+
+.me-2{
+    background-color: #316282 !important;
+}
+
+.me-2::placeholder{
+    color: white !important;
+}
+
+.img{
+    width: 68%;
+    float: left;
+}
+
+.ops{
+    background-color: #061e2e;
+    height: 396px;
+    width: 32%;
+    float: left;
+}
+
+.fotos{
+
+    height: 190px;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: space-between;
+    justify-content: space-between;
+    
+}
+
+.fotos img{
+  /* width: 300px; */
+    width: 192px;
+    height: 90px;
+    
+}
+
+#carouselExampleInterval {
+    width: 65%;
+    margin: auto;
+}
+
+.futer{
+    margin: 0 179.508px;
+}
+
+.ops{
+    color: white;
+}
+
+.ops h1{
+    font-size: 30px;
+    margin: 15px;
+}
+
+.ops h2{
+    font-size: 25px;
+    margin: 15px;
+}
+
+.ops h4{
+    font-size: 15px;
+    margin: 15px;
+ 
+}
+
+.ops span{
+    background-color:#8f98a0;   
+    padding: 2px 5px;
+}
+
+.ops h5{
+    font-size: 13px;
+    margin: 15px;
+    margin-top: 35px;
+    color: #1a9fff;
+}
+
+.carousel-control-next {
+    right: -110px !important ;
+}
+
+.carousel-control-next-icon {
+    /* background-color: black; */
+    height: 90px !important;
+    background: linear-gradient(to right, transparent,rgba(0, 0, 0, 0.618)) !important;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23fff'%3e%3cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
+
+.carousel-control-next-icon::after {
+    content: "";
+    position: absolute;
+    right: 65px !important ;
+    top: 175px;
+     width: 50px;
+     height: 45px !important;
+   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23fff'%3e%3cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+ }
+
+
+
+section{
+    width: 65%;
+    margin: auto;
+}
+
+.line4, .line3{
+
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.line4 > .game{
+    width: 24%;
+}
+
+
+.line3 > .game{
+    width: 32%;
+}
+
+.line4 img, .line3 img {
+    width: 100% !important;
+}
+
+.sale{
+    background-color: greenyellow;
+    width: max-content;
+    padding: 2px 2px;
+    font-weight: bold;
+}
+
+.game div{
+    display: flex;
+}
+
+.old{
+    background-color: rgba(0, 0, 0, 0.453);
+    color: grey;
+    text-decoration: line-through;
+    width: max-content;
+    padding: 2px 2px;
+    font-weight: 400;
+}
+.new{
+    background-color: rgba(0, 0, 0, 0.453);
+    color: rgb(255, 255, 255);
+    width: max-content;
+    padding: 2px 2px;
+    font-weight: 400;
+}
+
+#static{
+    flex-direction: row;
+    display: flex;
+    
+}
+
+#dinamic{
+    color: #dcdedf !important;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #dcdedf;
+}

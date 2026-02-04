@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- <script src="scripts/inoutbd.js"></script> -->
+    <script src="scripts/testauth.js"></script>
+    <link rel="stylesheet" href="css/mainpage.css">
+  </head>
+<body onload="testMain()">
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary_my">
+            <div class="container-fluid">
+              <img src="https://community.fastly.steamstatic.com/public/shared/images/header/logo_steam.svg?t=962016" alt="">
+              <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                  <div id="static">
+                    <li class="nav-item dropdown current">
+                      <a class="nav-link dropdown-toggle current_page_my" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Магазин
+                      </a>
+                      <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Главная</a></li>
+                        <li><a class="dropdown-item" href="#">Рекомендации</a></li>
+                        <li><a class="dropdown-item" href="#">Список желаемого</a></li>
+                        <li><a class="dropdown-item" href="#">...</a></li>
+                        <li><a class="dropdown-item" href="#">...</a></li>
+                        <li><a class="dropdown-item" href="#">...</a></li>
+                      </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                      <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Сообщество
+                      </a>
+                      <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Главное</a></li>
+                        <li><a class="dropdown-item" href="#">Обсуждения</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="#">Мастерская</a></li>
+                        <li><a class="dropdown-item" href="#">Торговая площажка</a></li>
+                        <li><a class="dropdown-item" href="#">Трансляции</a></li>
+                      </ul>
+                    </li>
+                  </div>
+
+                </ul>
+              </div>
+            </div>
+          </nav>
+          <div id="dinamic">
+              
+          </div>
+    </header> 
+
+          <!-- Синяя навигационная панель -->
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary" id="nav2">
+        <div class="container-fluid">
+          
+          
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              
+              
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Магазин
+                </a>
+                <ul class="dropdown-menu fl">
+                  <div>  
+                    <li><a class="dropdown-item" href="#">Главная страница</a></li>
+                    <li><a class="dropdown-item" href="#">Рекомендации сообщества</a></li>
+                    <li><a class="dropdown-item" href="#">Недавно просмотренные</a></li>
+                    <li><a class="dropdown-item" href="#">Кураторы Steam</a></li>
+                  </div> 
+                </ul>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Новое и интересное
+                </a>
+                <ul class="dropdown-menu fl" id="shop">
+                  <div>
+                    <div>  
+                        <li><a class="dropdown-item bl" href="#">Популярные</a></li>
+                        <li><a class="dropdown-item" href="#">Лидеры продаж</a></li>
+                        <li><a class="dropdown-item" href="#">Самые Популярные</a></li>
+                        <li><p></p></li>
+                        <li><a class="dropdown-item" href="#">Новинки</a></li>
+                        <li><a class="dropdown-item" href="#">Будущие продукты</a></li>
+                        <li><a class="dropdown-item bl" href="#">НОВОСТИ И ОБНАВЛЕНИЯ</a></li>
+                        <li><a class="dropdown-item" href="#">Недавно обновленные</a></li>
+                    </div>
+                    <p class="vert"></p>
+                    <div>
+                        <li><a class="dropdown-item bl" href="#">Промоакции и события</a></li>
+                        <li><a class="dropdown-item" href="#">Специальные предложения</a></li>
+                        <li><a class="dropdown-item" href="#">Распродажи</a></li>
+                        <li><p></p></li>
+                        <li><a class="dropdown-item" href="#">Итоги Steam</a></li>
+                        <li><a class="dropdown-item" href="#">Фемьтапль "Играм быть</a></li>
+                        <li><a class="dropdown-item" href="#">Премия steam</a></li>
+                    </div>
+                  </div>
+                </ul>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Категории
+                </a>
+                <ul class="dropdown-menu">
+                        <li><a class="dropdown-item bl" href="#">Action</a></li>
+                        <li><a class="dropdown-item" href="#">Another action</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        <div>  
+                          <li><a class="dropdown-item" href="#">Популярные</a></li>
+                          <li><a class="dropdown-item" href="#">Лидеры продаж</a></li>
+                          <li><hr class="dropdown-divider"></li>
+                          <li><a class="dropdown-item" href="#">Самые Популярные</a></li>
+                          <li><a class="dropdown-item" href="#">Новинки</a></li>
+                          <li><a class="dropdown-item" href="#">Будущие продукты</a></li>
+                          <li><a class="dropdown-item" href="#">НЛВЛМТИ И ОБНАВЛЕНИЯ</a></li>
+                          <li><a class="dropdown-item" href="#">Недавно обновленные</a></li>
+                      </div>
+                      <div>
+                          <li><a class="dropdown-item" href="#">Промоакции и события</a></li>
+                          <li><a class="dropdown-item" href="#">Специальные предложения</a></li>
+                          <li><hr class="dropdown-divider"></li>
+                          <li><a class="dropdown-item" href="#">Распродажи</a></li>
+                          <li><a class="dropdown-item" href="#">Итоги Steam</a></li>
+                          <li><a class="dropdown-item" href="#">Фемьтапль "Играм быть</a></li>
+                          <li><a class="dropdown-item" href="#">Премия steam</a></li>
+                      </div>
+                      <div>  
+                        <li><a class="dropdown-item" href="#">Популярные</a></li>
+                        <li><a class="dropdown-item" href="#">Лидеры продаж</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="#">Самые Популярные</a></li>
+                        <li><a class="dropdown-item" href="#">Новинки</a></li>
+                        <li><a class="dropdown-item" href="#">Будущие продукты</a></li>
+                        <li><a class="dropdown-item" href="#">НЛВЛМТИ И ОБНАВЛЕНИЯ</a></li>
+                        <li><a class="dropdown-item" href="#">Недавно обновленные</a></li>
+                    </div>
+                    
+                      </ul>
+                    </li>
+
+                    <li class="nav-item">
+                      <a class="nav-link" href="#">Предметы за очки</a>
+                    </li>
+
+                    <li class="nav-item">
+                      <a class="nav-link" href="#">Новости</a>
+                    </li>
+                    
+                    <li class="nav-item">
+                      <a class="nav-link" href="#">Лаборатории</a>
+                    </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input class="form-control me-2" type="search" placeholder="Поиск" aria-label="Search">
+              <button class="btn btn-outline-success" type="submit">
+                <img src="img/main/search.svg" alt="">
+              </button>
+            </form>
+          </div>
+        </div>
+      </nav>    
+
+
+    <!-- <video loop muted="" playsinline="" preload="none" id="home_video_desktop" class="fullscreen-bg__video" alt="Избранная промоакция">
+        <source src="https://shared.fastly.steamstatic.com/store_item_assets/steam/clusters/frontpage/a547ffda6c006d95f57368e1/webm_page_bg_russian.webm?t=1740677467" type="video/webm">
+        <source src="https://shared.fastly.steamstatic.com/store_item_assets/steam/clusters/frontpage/a547ffda6c006d95f57368e1/mp4_page_bg_russian.mp4?t=1740677467" type="video/mp4">
+    </video> -->
+
+
+  <main>
+   
+    <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active" data-bs-interval="10000">
+         
+          <div class="img">
+            <img src="https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/236390/header.jpg?t=1740747992" class="d-block w-100" alt="...">
+          </div>
+
+          <div class="ops">
+            <h1> War Thunder </h1>
+            <div class="fotos">
+              <img src="https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/236390/header.jpg?t=1740747992" alt="">
+              <img src="https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/236390/header.jpg?t=1740747992" alt="">
+              <img src="https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/236390/header.jpg?t=1740747992" alt="">
+              <img src="https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/236390/header.jpg?t=1740747992" alt="">
+            </div>
+            <h2>Купите сейчас</h2>
+            <h4> <span>Top Seller</span> </h4>
+            <h5>500 руб.</h5>
+          </div>
+
+        </div>
+        <div class="carousel-item active" data-bs-interval="10000">
+         
+          <div class="img">
+            <img src="https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/236390/header.jpg?t=1740747992" class="d-block w-100" alt="...">
+          </div>
+
+          <div class="ops">
+            <h1> War Thunder </h1>
+            <div class="fotos">
+              <img src="https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/236390/header.jpg?t=1740747992" alt="">
+              <img src="https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/236390/header.jpg?t=1740747992" alt="">
+              <img src="https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/236390/header.jpg?t=1740747992" alt="">
+              <img src="https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/236390/header.jpg?t=1740747992" alt="">
+            </div>
+            <h2>Купите сейчас</h2>
+            <h4> <span>Top Seller</span> </h4>
+            <h5>500 руб.</h5>
+          </div>
+
+        </div>
+        <div class="carousel-item active" data-bs-interval="10000">
+         
+          <div class="img">
+            <img src="https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/236390/header.jpg?t=1740747992" class="d-block w-100" alt="...">
+          </div>
+
+          <div class="ops">
+            <h1> War Thunder </h1>
+            <div class="fotos">
+              <img src="https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/236390/header.jpg?t=1740747992" alt="">
+              <img src="https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/236390/header.jpg?t=1740747992" alt="">
+              <img src="https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/236390/header.jpg?t=1740747992" alt="">
+              <img src="https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/236390/header.jpg?t=1740747992" alt="">
+            </div>
+            <h2>Купите сейчас</h2>
+            <h4> <span>Top Seller</span> </h4>
+            <h5>500 руб.</h5>
+          </div>
+
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="arr"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <section>
+      <div class="line4">
+        <div class="game">
+          <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2920570/header.jpg?t=1738015624" alt="">
+          <div>
+            <p class="sale">-10%</p>
+            <p class="old">1799₽</p>
+            <p class="new">1187₽</p>
+          </div>
+        </div>
+        <div class="game">
+          <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2920570/header.jpg?t=1738015624" alt="">
+          <div>
+            <p class="sale">-10%</p>
+            <p class="old">1799₽</p>
+            <p class="new">1187₽</p>
+          </div>
+        </div>
+        <div class="game">
+          <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2920570/header.jpg?t=1738015624" alt="">
+          <div>
+            <p class="sale">-10%</p>
+            <p class="old">1799₽</p>
+            <p class="new">1187₽</p>
+          </div>
+        </div>
+          <div class="game">
+            <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2920570/header.jpg?t=1738015624" alt="">
+            <div>
+              <p class="sale">-10%</p>
+              <p class="old">1799₽</p>
+              <p class="new">1187₽</p>
+            </div>
+          </div>
+        </div>
+     <div class="line3">
+      <div class="game">
+        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/518790/capsule_616x353.jpg?t=1738685914" alt="">
+        <div>
+          <p class="sale">-75%</p>
+          <p class="old">1799₽</p>
+          <p class="new">1187₽</p>
+        </div>
+      </div>
+      <div class="game">
+        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/518790/capsule_616x353.jpg?t=1738685914" alt="">
+        <div>
+          <p class="sale">-75%</p>
+          <p class="old">1799₽</p>
+          <p class="new">1187₽</p>
+        </div>
+      </div>
+      <div class="game">
+        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/518790/header.jpg?t=1738685914" alt="">
+        <div>
+          <p class="sale">-75%</p>
+          <p class="old">1799₽</p>
+          <p class="new">1187₽</p>
+        </div>
+      </div>
+     </div>
+    </section>
+
+
+
+
+
+
+
+
+
+  </main>
+    
+
+
+
+
+
+  
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<footer>
+  
+  <hr>
+  <div class="futer">
+    <div id="footer_img"> 
+      <div><img src="https://store.fastly.steamstatic.com/public/images/footerLogo_valve_new.png" alt=""></div>
+      <div><img src="https://store.fastly.steamstatic.com/public/images/v6/logo_steam_footer.png" alt=""></div>
+    </div>
+
+    <div class="clear"></div>
+    <p>
+      © 2025 Valve Corporation. Все права сохранены. Все торговые марки являются собственностью соответствующих владельцев в США и других странах.
+      НДС включён во все цены, где он применим.   <a href="#" style="text-decoration: none;">Политика конфиденциальности</a>   |   <a href="#" style="text-decoration: none;">Правовая информация</a>   |  <a href="#" style="text-decoration: none;">Соглашение подписчика Steam</a>   |   <a href="#" style="text-decoration: none;">Возвраты</a>   |   <a href="#" style="text-decoration: none;">Файлы cookie</a>
+    <hr>
+    <p>
+    <a href="#" style="text-decoration: none;">О Valve</a>  |  <a href="#" style="text-decoration: none;">Вакансии</a>  |  <a href="#" style="text-decoration: none;">Steamworks</a>  |  <a href="#" style="text-decoration: none;">Дистрибуция Steam</a>  |  <a href="#" style="text-decoration: none;">Служба поддержки</a>  |  <a href="#" style="text-decoration: none;">Подарочные карты</a>  |  <a href="#" style="text-decoration: none;">Facebook: Steam</a>  |  <a href="#" style="text-decoration: none;">X: @Steam</a>  |  <a href="#" style="text-decoration: none;">Bluesky: Steampowered</a>
+    </p>
+  </div>  
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+вход на отдельной странице как и регистрация
+есть кнопка помогите я не могу войти
+при регистрации будет доп вопрос и ответ
+отдельная база для Игр которые купили
+баланс и возможность пополнения
+на j сделать несколько бесплатных
