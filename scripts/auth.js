@@ -9,7 +9,7 @@ function logIn() {
 
     login.value=""
     password.value="";
-    fetch('http://localhost/mainpage2/api/auth.php', {
+    fetch('http://localhost/mysite/api/auth.php', {
       method: 'POST',
       body: params
       }).then(
@@ -25,7 +25,7 @@ function logIn() {
             localStorage.setItem("login",true)
             localStorage.setItem("storageUserID",text.userID)
             localStorage.setItem("storageUserGames",text.userGames)
-            window.location.href = 'http://localhost/mainpage2/index.html';
+            window.location.href = 'http://localhost/mysite/index.html';
          }
       }
     );

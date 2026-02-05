@@ -10,7 +10,7 @@ function sendData(){
     params.set('surname', password);
     params.set('age', email);
 
-    fetch('http://localhost/site/php/fetchserver.php', {
+    fetch('http://localhost/mysite/api/fetchserver.php', {
        method: 'POST',
        body: params
     }).then(
@@ -27,7 +27,7 @@ function sendData(){
 
 function myAccept() {
     let acceptDiv=document.querySelector("#acceptDiv")
-    fetch('http://localhost/site/php/getindb.php').then(
+    fetch('http://localhost/mysite/api/getindb.php').then(
                response => {
                   return response.text();
                }

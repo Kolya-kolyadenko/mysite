@@ -19,7 +19,7 @@ function sendGamesId() {
    let page=1;
    params.set('page', page);
 
-   fetch('http://localhost/Mainpage2/api/allgame.php', {
+   fetch('http://localhost/mysite/api/allgame.php', {
       method: 'POST',
       body: params
    }).then(

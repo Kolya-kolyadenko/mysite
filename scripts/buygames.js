@@ -24,7 +24,7 @@ function gameAdd(gameId) {
    params.set('gameId', gameId);
    params.set('userId', localStorage.getItem("storageUserID"));
 
-   fetch('http://localhost/Mainpage2/api/bygame.php', {
+   fetch('http://localhost/mysite/api/bygame.php', {
       method: 'POST',
       body: params
    }).then(
@@ -35,7 +35,7 @@ function gameAdd(gameId) {
       text => {
         console.log(text);
         localStorage.setItem("storageUserGames",text)
-        window.location.href = 'http://localhost/Mainpage2/pages/library.html';
+        window.location.href = 'http://localhost/mysite/pages/library.html';
       }
     );
 }

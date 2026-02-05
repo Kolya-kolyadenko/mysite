@@ -11,7 +11,7 @@ function sendData(){
    login.value=""
    password.value="";
    email.value="";
-   fetch('http://localhost/Mainpage2/api/reg.php', {
+   fetch('http://localhost/mysite/api/reg.php', {
       method: 'POST',
       body: params
    }).then(
@@ -22,7 +22,7 @@ function sendData(){
       text => {
          alert( text);
           if(text=="Регистрация успешна"){
-            window.location.href = 'http://localhost/Mainpage2/pages/auth.html';
+            window.location.href = 'http://localhost/mysite/pages/auth.html';
          }
       }
    );
