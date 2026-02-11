@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Хост: 127.0.0.1
--- Время создания: Янв 29 2026 г., 17:53
+-- Время создания: Фев 05 2026 г., 01:32
 -- Версия сервера: 10.4.32-MariaDB
 -- Версия PHP: 8.2.12
 
@@ -37,7 +37,7 @@ CREATE TABLE `games` (
 --
 
 INSERT INTO `games` (`id`, `info`) VALUES
-(111, '{\"name\":\"dota\",\"info\":\"text for dota\"}'),
+(111, '{\"name\":\"dota\",\"img\":\"https://localhost/mysite/img/game/dota_2.jpg\"}'),
 (112, '{\"name\":\"CS\",\"info\":\"text for CS\"}'),
 (113, '{\"name\":\"Rave\",\"info\":\"text for Rave\"}'),
 (114, '{\"name\":\"Push\",\"info\":\"text for Push\"}'),

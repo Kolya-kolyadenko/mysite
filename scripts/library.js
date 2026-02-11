@@ -37,7 +37,7 @@ function generateGames(allGames) {
    for(elem of allGames.gamesinfo){
       gamesBlock.innerHTML+=`
          <div class="game">
-            <div id="img">${elem.img}</div>
+            <div id="img"><img src='${elem.img}'></div>
           <a href="gamesite.html" id="igra"><span>${elem.name}</span></a>
           <div id="buttons">
             <a href="gamesite.html"><button id="shop">На страницу в магазине</button></a>

@@ -48,6 +48,12 @@ h1{
     width: 115px;
 }
 
+.glav_img{
+    width: 615px !important;
+    height: 360px !important;
+    padding-bottom: 10px !important;
+}
+
 #img{
     display: flex;
 }

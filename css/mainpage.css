@@ -29,7 +29,7 @@ header {
 }
 
 header #dinamic{
-    color: whitesmoke;
+    color: whitesmoke !important;
 }
 header #dinamic span{
     margin-left: 20px;
@@ -373,5 +373,12 @@ section{
     color: #dcdedf !important;
     text-transform: uppercase;
     text-decoration: none;
-    color: #dcdedf;
+    color: #dcdedf !important;
+    align-items: center;
+}
+
+
+#dinamic>span{
+    display: flex !important;
+    justify-content: center !important;
 }
